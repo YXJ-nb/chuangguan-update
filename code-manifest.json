@@ -1,1 +1,1 @@
-{"codeVersion":10,"minShellVersion":94,"dexPath":"code/game-10.dex","sha256":"04ace072421d2f1d63d1d4a0d4c7107bc301f5a1ab15e9a0830cd28fe1d247cf","size":318628,"changelog":"联机新增单挑模式：创建房间可选合作/单挑，1对1先到10杀获胜"}
+{"codeVersion":12,"minShellVersion":95,"dexPath":"code/game-12.dex","sha256":"2899f3996391e80a51852a75ffd005d881744e61bc582ed4d57578f29ccb6bc6","size":321632,"changelog":"新增障碍物弹孔效果；更新线路显示优化"}
