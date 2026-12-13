@@ -1,1 +1,1 @@
-{"codeVersion":7,"minShellVersion":94,"dexPath":"code/game-7.dex","sha256":"e043a41b4123e91b0c5ab021e170d8fdd6affab7e928f4a1016c138380b39171","size":306036,"changelog":"优化帧率；大厅新增设置可调60/90/120帧"}
+{"codeVersion":8,"minShellVersion":94,"dexPath":"code/game-8.dex","sha256":"10e5c7b7f15699f2eba26e590d361eec89bf55e4d88762456acac929433de338","size":308332,"changelog":"修复地图空隙与实体建模；特效资源替换，击中障碍物不再出大球"}
