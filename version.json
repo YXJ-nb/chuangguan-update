@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "v57",
-  "changelog": "新增云更新：有网络时自动检测新版本并弹窗提示。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v57/chuangguan-v57.apk",
-  "sha256": "5678abcb22a13cd6a0cfae698c3d5a365320487a58014b30bc7f10e2e3b7c463",
+  "versionCode": 60,
+  "versionName": "v60",
+  "changelog": "修复闪退；大厅关卡选择改为按钮点开选关；奶娃去掉左右摇摆，腿部增加跑步动作；镭射眼更准、世上无知己两次音波、三头镭射50%齐射50%轮流、召唤奶娃更多。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v60/chuangguan-v60.apk",
+  "sha256": "a0cc9ddab8ad30eaf8df317ebb93333981e66643892ad28d9e24c5aa54a85d15",
   "sizeMB": 114,
   "force": false
 }
