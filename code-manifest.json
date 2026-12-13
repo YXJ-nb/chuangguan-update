@@ -1,1 +1,1 @@
-{"codeVersion":3,"minShellVersion":91,"dexPath":"code/game-3.dex","sha256":"a29ad49eb918065df6c5626f6fe5ee483ff42062f28ee4533349f21b54206194","size":298076,"changelog":"修复子弹追踪/队友火箭筒/爆炸特效同步；联机第4关世知4000血三头各1800；作者模式新增飞天"}
+{"codeVersion":4,"minShellVersion":92,"dexPath":"code/game-4.dex","sha256":"5404e874adb658d705f3d375a0868275d438d70e940edf05ab7219c0dfcf2c7a","size":298516,"changelog":"作者模式新增无限子弹"}
