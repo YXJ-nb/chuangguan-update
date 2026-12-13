@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "v64",
-  "changelog": "镭射眼40%概率必中、60%打偏；单个世知新增瞬移技能（每次离上次位置5-8米）；三个头分布在天空三角位置；云更新检查增加GitHub API源，避免镜像缓存旧版本。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v64/chuangguan-v64.apk",
-  "sha256": "ba5b49b73469eaa9593015e709952f0e93e490f795220e8534d8d0ab46afcb76",
+  "versionCode": 65,
+  "versionName": "v65",
+  "changelog": "镭射眼打中和打不中各50%；单个世知瞬移距离改为15-20米。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v65/chuangguan-v65.apk",
+  "sha256": "fbde19af8d2e825510b5506720bc519d5caf5bd011b88d134568b371b1bc0a2b",
   "sizeMB": 114,
   "force": false
 }
