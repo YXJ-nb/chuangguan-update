@@ -1,0 +1,12 @@
+VFX textures (resVersion 7)
+Kenney Particle Pack / Smoke Particles (https://kenney.nl) - CC0 1.0
+  fire.png (explosion00), smoke.png (blackSmoke00), trail.png (whitePuff00),
+  dust.png (smoke_04), spark.png (trace_01), debris.png (dirt_02),
+  ring.png (circle_03), scorch.png (scorch_01), glow.png (light_01),
+  tracer.png (trace_05), laser.png (spark_07, rotated), hurt.png (circle_01)
+OpenGameArt "Animated particle effects #2" by para
+  https://opengameart.org/content/animated-particle-effects-2 - CC0 1.0
+  blood.png (blood_hit_01)
+Retained earlier online resources:
+  muzzle.png - CGHEVEN realistic muzzle flipbook, CC0
+  launcher.jpg - existing launcher texture
