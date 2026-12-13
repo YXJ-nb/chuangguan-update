@@ -1,9 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "v62",
-  "changelog": "第4关禁止使用房主神器（火箭筒）；修复云更新不弹窗（多镜像检查）；大厅关卡选择改为按钮点开选关，右上角可手动检查更新；奶娃去掉左右摇摆，腿部增加跑步动作。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v62/chuangguan-v62.apk",
-  "sha256": "3aa3476049f381c051a31d6b2596e676491192c611ece2dbf12123dadd07e0c9",
+  "versionCode": 63,
+  "versionName": "v63",
+  "changelog": "镭射眼40%概率必中、60%打偏；单个世知新增瞬移技能（每次离上次位置5-8米）；三个头分布在天空三角位置。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v63/chuangguan-v63.apk",
+  "sha256": "c94eded2b684ca100353df40f9ebc5d8bd73d7f0a1fbc554ae4258453d454d86",
   "sizeMB": 114,
   "force": false
 }
