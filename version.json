@@ -1,0 +1,9 @@
+{
+  "versionCode": 57,
+  "versionName": "v57",
+  "changelog": "新增云更新：有网络时自动检测新版本并弹窗提示。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v57/chuangguan-v57.apk",
+  "sha256": "5678abcb22a13cd6a0cfae698c3d5a365320487a58014b30bc7f10e2e3b7c463",
+  "sizeMB": 114,
+  "force": false
+}
