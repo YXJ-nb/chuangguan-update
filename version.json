@@ -1,9 +1,1 @@
-{
-  "versionCode": 66,
-  "versionName": "v66",
-  "changelog": "玩家血量改为150；第2、3、4关增加医疗箱按钮，6秒可用一次，一次回35点血。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v66/chuangguan-v66.apk",
-  "sha256": "0730a86a3c0b346850d0ab2b150b797328bec8adcbb4bff20207f6119851451f",
-  "sizeMB": 114,
-  "force": false
-}
+{"apkUrl":"https://github.com/YXJ-nb/chuangguan-update/releases/download/v77/chuangguan-v77.apk","changelog":"新增联机合作：2~4人一起打怪，头顶显示1~4号；直连优先延迟低，服务器中继更稳定，可在创建房间时选择；第1关奶娃改为15/18/21只；更新和联机界面改为iOS 26液态玻璃风格。","force":false,"sha256":"ccc44d62f97e6e406adba12de5502896a2db6e1b437eaf1c55b9f02a93b7ef8f","sizeMB":115,"versionCode":77,"versionName":"v77"}
