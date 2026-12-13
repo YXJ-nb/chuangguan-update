@@ -1,1 +1,1 @@
-{"codeVersion":5,"minShellVersion":93,"dexPath":"code/game-5.dex","sha256":"06486b1b23d8eaf59e04ef1c39a2c0a33a64332c6dffed739fc354d4f7d1ded0","size":298516,"changelog":"作者模式新增无限子弹"}
+{"codeVersion":6,"minShellVersion":94,"dexPath":"code/game-6.dex","sha256":"c29e0648d9c35bcd89e4765ee8af7a4414a71bf3ec6bc4e8c96cc7a350761422","size":298580,"changelog":"修复更新检查误报"}
