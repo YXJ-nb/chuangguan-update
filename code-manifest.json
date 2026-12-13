@@ -1,1 +1,1 @@
-{"codeVersion":8,"minShellVersion":94,"dexPath":"code/game-8.dex","sha256":"10e5c7b7f15699f2eba26e590d361eec89bf55e4d88762456acac929433de338","size":308332,"changelog":"修复地图空隙与实体建模；特效资源替换，击中障碍物不再出大球"}
+{"codeVersion":9,"minShellVersion":94,"dexPath":"code/game-9.dex","sha256":"1fec049eecfea23c5c857e7086386bedc110ea2cb77554ba748737c6d8b58661","size":309216,"changelog":"更新检测与下载新增国内镜像线路，国内更新更快"}
