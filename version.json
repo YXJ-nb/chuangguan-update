@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "v65",
-  "changelog": "镭射眼打中和打不中各50%；单个世知瞬移距离改为15-20米。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v65/chuangguan-v65.apk",
-  "sha256": "fbde19af8d2e825510b5506720bc519d5caf5bd011b88d134568b371b1bc0a2b",
+  "versionCode": 66,
+  "versionName": "v66",
+  "changelog": "玩家血量改为150；第2、3、4关增加医疗箱按钮，6秒可用一次，一次回35点血。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v66/chuangguan-v66.apk",
+  "sha256": "0730a86a3c0b346850d0ab2b150b797328bec8adcbb4bff20207f6119851451f",
   "sizeMB": 114,
   "force": false
 }
