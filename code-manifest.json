@@ -1,1 +1,1 @@
-{"codeVersion":9,"minShellVersion":94,"dexPath":"code/game-9.dex","sha256":"1fec049eecfea23c5c857e7086386bedc110ea2cb77554ba748737c6d8b58661","size":309216,"changelog":"更新检测与下载新增国内镜像线路，国内更新更快"}
+{"codeVersion":10,"minShellVersion":94,"dexPath":"code/game-10.dex","sha256":"04ace072421d2f1d63d1d4a0d4c7107bc301f5a1ab15e9a0830cd28fe1d247cf","size":318628,"changelog":"联机新增单挑模式：创建房间可选合作/单挑，1对1先到10杀获胜"}
