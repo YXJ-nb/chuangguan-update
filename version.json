@@ -1,9 +1,9 @@
 {
-  "versionCode": 60,
-  "versionName": "v60",
-  "changelog": "修复闪退；大厅关卡选择改为按钮点开选关；奶娃去掉左右摇摆，腿部增加跑步动作；镭射眼更准、世上无知己两次音波、三头镭射50%齐射50%轮流、召唤奶娃更多。",
-  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v60/chuangguan-v60.apk",
-  "sha256": "a0cc9ddab8ad30eaf8df317ebb93333981e66643892ad28d9e24c5aa54a85d15",
+  "versionCode": 62,
+  "versionName": "v62",
+  "changelog": "第4关禁止使用房主神器（火箭筒）；修复云更新不弹窗（多镜像检查）；大厅关卡选择改为按钮点开选关，右上角可手动检查更新；奶娃去掉左右摇摆，腿部增加跑步动作。",
+  "apkUrl": "https://github.com/YXJ-nb/chuangguan-update/releases/download/v62/chuangguan-v62.apk",
+  "sha256": "3aa3476049f381c051a31d6b2596e676491192c611ece2dbf12123dadd07e0c9",
   "sizeMB": 114,
   "force": false
 }
