@@ -1,1 +1,1 @@
-{"codeVersion":6,"minShellVersion":94,"dexPath":"code/game-6.dex","sha256":"c29e0648d9c35bcd89e4765ee8af7a4414a71bf3ec6bc4e8c96cc7a350761422","size":298580,"changelog":"修复更新检查误报"}
+{"codeVersion":7,"minShellVersion":94,"dexPath":"code/game-7.dex","sha256":"e043a41b4123e91b0c5ab021e170d8fdd6affab7e928f4a1016c138380b39171","size":306036,"changelog":"优化帧率；大厅新增设置可调60/90/120帧"}
