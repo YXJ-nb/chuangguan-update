@@ -12,6 +12,8 @@
 //   server -> client:   'F' + fromId + '|' + innerFrame
 const http = require('http');
 const dgram = require('dgram');
+const fs = require('fs');
+const path = require('path');
 const { WebSocketServer } = require('ws');
 
 const PORT = process.env.SERVER_PORT || process.env.PORT || 8080;
@@ -19,10 +21,81 @@ const MAX_PLAYERS = 4;
 const UDP_EXPIRE_MS = parseInt(process.env.UDP_EXPIRE_MS || '15000', 10);
 const rooms = new Map(); // code -> Set of clients
 
+/* ---------- update file hosting (replaces banned Gitee mirror) ----------
+   GET /update/<path> serves files from UPDATE_DIR (default
+   /opt/chuangguan-relay/update): version.json / code-manifest.json /
+   res-manifest.json / code/*.dex / res/... / releases/*.apk.
+   Streamed with Range support (client resume). Kept deliberately
+   light so co-op relaying is unaffected: max 4 concurrent file
+   downloads, everything else (health/WS/UDP) untouched. */
+const UPDATE_DIR = path.resolve(
+  process.env.UPDATE_DIR || '/opt/chuangguan-relay/update');
+const UPDATE_TYPES = {
+  '.json': 'application/json', '.apk': 'application/vnd.android.package-archive',
+  '.dex': 'application/octet-stream', '.ogg': 'audio/ogg',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.txt': 'text/plain',
+  '.mdl2': 'application/octet-stream', '.mdl3': 'application/octet-stream',
+  '.bin': 'application/octet-stream',
+};
+let updateDownloads = 0;
+
+function serveUpdate(req, res, pathname) {
+  let rel;
+  try { rel = decodeURIComponent(pathname.slice('/update/'.length)); }
+  catch (e) { res.writeHead(400); res.end('bad path'); return; }
+  const file = path.resolve(UPDATE_DIR, rel);
+  if (!rel || (file !== UPDATE_DIR && !file.startsWith(UPDATE_DIR + path.sep))) {
+    res.writeHead(403); res.end('forbidden'); return;
+  }
+  fs.stat(file, (err, st) => {
+    if (err || !st.isFile()) { res.writeHead(404); res.end('not found'); return; }
+    if (updateDownloads >= 4) {
+      res.writeHead(503, { 'Retry-After': '5' }); res.end('busy'); return;
+    }
+    const type = UPDATE_TYPES[path.extname(file).toLowerCase()]
+      || 'application/octet-stream';
+    let start = 0, end = st.size - 1, code = 200;
+    const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+    if (m && (m[1] || m[2])) {
+      if (m[1]) { start = parseInt(m[1], 10); if (m[2]) end = parseInt(m[2], 10); }
+      else { start = Math.max(0, st.size - parseInt(m[2], 10)); }
+      if (start > end || start >= st.size) {
+        res.writeHead(416, { 'Content-Range': 'bytes */' + st.size });
+        res.end(); return;
+      }
+      end = Math.min(end, st.size - 1);
+      code = 206;
+    }
+    const headers = {
+      'Content-Type': type,
+      'Content-Length': end - start + 1,
+      'Accept-Ranges': 'bytes',
+      'Cache-Control': 'no-cache',
+    };
+    if (code === 206) {
+      headers['Content-Range'] = 'bytes ' + start + '-' + end + '/' + st.size;
+    }
+    res.writeHead(code, headers);
+    if (req.method === 'HEAD') { res.end(); return; }
+    updateDownloads++;
+    const stream = fs.createReadStream(file, { start, end });
+    let counted = true;
+    const done = () => { if (counted) { counted = false; updateDownloads--; } };
+    stream.on('error', () => { done(); res.destroy(); });
+    stream.on('end', done);
+    res.on('close', () => { stream.destroy(); done(); });
+    stream.pipe(res);
+  });
+}
+
 const server = http.createServer((req, res) => {
-  if (req.url === '/health' || req.url === '/') {
+  const pathname = (req.url || '').split('?')[0];
+  if (pathname === '/health' || pathname === '/') {
     res.writeHead(200, { 'Content-Type': 'text/plain' });
     res.end('chuangguan relay ok');
+  } else if (pathname.startsWith('/update/')
+      && (req.method === 'GET' || req.method === 'HEAD')) {
+    serveUpdate(req, res, pathname);
   } else {
     res.writeHead(404);
     res.end('not found');
