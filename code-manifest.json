@@ -1,1 +1,1 @@
-{"codeVersion":12,"minShellVersion":95,"dexPath":"code/game-12.dex","sha256":"2899f3996391e80a51852a75ffd005d881744e61bc582ed4d57578f29ccb6bc6","size":321632,"changelog":"新增障碍物弹孔效果；更新线路显示优化"}
+{"codeVersion":13,"minShellVersion":95,"dexPath":"code/game-13.dex","sha256":"1a0e4d58dc0a0bfc7ceb1e2ad9249991ec3f52e9bccf80a8984e57e611890d84","size":321664,"changelog":"修复单挑模式进入后变成合作模式"}
