@@ -1,1 +1,1 @@
-{"codeVersion":13,"minShellVersion":95,"dexPath":"code/game-13.dex","sha256":"1a0e4d58dc0a0bfc7ceb1e2ad9249991ec3f52e9bccf80a8984e57e611890d84","size":321664,"changelog":"修复单挑模式进入后变成合作模式"}
+{"codeVersion":14,"minShellVersion":95,"dexPath":"code/game-14.dex","sha256":"36fa874e80ba3d22e430d27a66b55f85b1472195044b0334f83ee5069fe5b5a3","size":340488,"changelog":"新队友模型与持枪/开镜/换弹动作；第一人称换弹全过程"}
