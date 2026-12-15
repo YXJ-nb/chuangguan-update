@@ -1,0 +1,68 @@
+3D models by Kenney (kenney.nl) and Quaternius (quaternius.com), CC0 1.0 public domain.
+Obtained via github.com/Touhid-HZ/shooter-asset-library (CC0 collection).
+
+Map: Starter Town And Outlands (Medieval MMO Starter Realm) by 3DAssets.dev
+Source: https://3dassets.dev/assets/medieval-mmo-starter-realm-starter-town--22d3475e-starter-scene
+Licence: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Modified: scaled, gate doors removed, cluster-decimated for mobile.
+
+Map: Surf Beach Cove (Beach Surf and Paddle Kit) by 3DAssets.dev
+Source: https://3dassets.dev/assets/beach-surf-and-paddle-kit-surf-beach-cov-c569902d-starter-scene
+Licence: CC0 1.0 Universal. Full geometry kept, no decimation; scaled and rotated.
+Palm: Stylized Palm Tree Leaning by 3DAssets.dev, CC0 1.0.
+Sand texture: Coast Sand 05 by Poly Haven, CC0 1.0 (https://polyhaven.com/a/coast_sand_05).
+
+Realistic beach props: Coconut Palm Tree, Tropical Beach Bungalow, Beach Shack, Lifeguard Tower,
+Patio Umbrella, Beach Volleyball Court, Windsurf Board With Sail, Granite Cliff Rock,
+Limestone Boulder, Driftwood Branch by Mint (https://mint.gg/free-3d-models), CC0 1.0.
+Full geometry kept, no decimation.
+
+Map: industry.blend supplied by the user (port/shipyard scene), converted with Blender,
+full geometry kept except the 1.85M-triangle ocean plane, replaced by the animated sea shader.
+
+Muzzle flash flipbook: Realistic Muzzle Flash 01 Side by CGHEVEN (https://cgheven.com), CC0.
+
+Laser beam texture: Red Laser Beam by ParticleFX Studio
+(https://www.particlefx.studio/effects/red-laser-beam), free download,
+commercial use allowed, no credit required.
+
+Teammate/opponent character (char_soldier.mdl3, code14): same model as lobby,
+"Military tactical suit (LowPolyGameReady)" by DanlyVostok (@1799danly)
+Source: https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Modified: scaled to 1.80m, Quaternius animations retargeted by bone name and
+baked to vertex frames (MDL3), arms IK-posed onto rifle grips, root motion removed.
+(previous untextured teammate model: "FREE [Military Soldier] RIGGED" by BAMEN, CC BY 4.0)
+
+Lobby character (char_lobby.mdl3): "Military tactical suit (LowPolyGameReady)" by DanlyVostok (@1799danly)
+Source: https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Modified: scaled to 1.80m, arms posed to hold a rifle, textures converted WebP->JPG (max 1024), headset repositioned.
+
+Character animations (baked into char_soldier.mdl3): Quaternius Universal Animation Library 1 & 2
+Source: https://quaternius.com/packs/universalanimationlibrary.html
+Licence: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+
+AK47 / Saiga-12K models (gun_ak47*, gun_s12k*):
+RetroFleshed Arsenal 128 by Marc Macbain / RetroFleshed
+(https://retrofleshed.itch.io/arsenal-128-free-3d-guns).
+Royalty-free commercial & personal game asset license: free to use, modify,
+render, compile and embed in unlimited commercial or non-commercial games and
+interactive software, no royalties or attribution required (credit appreciated).
+May NOT redistribute/repackage/resell the raw or lightly modified assets as a
+standalone asset pack or competing library; distribution only embedded inside
+own software/game. Provided "as is" without warranty.
+
+First-person tactical-glove arms (arms_l / arms_r):
+LiminalProps Free Animated TT-33 Pistol pack by LiminalProps
+(https://liminalprops.itch.io/free-animated-tt-33-pistol-hd-pbr-fps-weapon-with-arms).
+May use in unlimited commercial and non-commercial projects, modify/recolour/
+cut up/combine, and ship inside the finished compiled/packaged project.
+May NOT resell, redistribute, sublicense or give away the raw asset files on
+their own or as part of another asset pack/template/starter kit, nor claim
+original authorship of the unmodified files.
+
+AKM rifle model (gun_akm / gun_akm_mag / gun_akm_bolt, v84):
+user-supplied FBX by 真红的烤蛋糕 (Bilibili space.bilibili.com/693051710),
+readme states free distribution （免费配布资源）; converted without decimation
+(19066 tris), textures BaseColor+AO multiplied, resized to 1024 JPG.
