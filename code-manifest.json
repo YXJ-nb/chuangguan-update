@@ -1,1 +1,1 @@
-{"codeVersion":16,"minShellVersion":95,"dexPath":"code/game-16.dex","sha256":"d025e3795c993118f8980e133467d75a8345cf284f39fe07821826a7b60da165","size":347092,"changelog":"修复枪口火光与加特林姿势"}
+{"codeVersion": 21, "minShellVersion": 95, "dexPath": "code/game-21.dex", "sha256": "e7e26af00a08b1387798adf465864f3ad3310fffa8776fda5e9140ad794168e3", "size": 363728, "changelog": "新增第5关·茄霸。这将是最后一次更新，后续会关闭联机服务器。"}
