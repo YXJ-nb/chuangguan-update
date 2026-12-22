@@ -1,1 +1,1 @@
-{"codeVersion": 21, "minShellVersion": 95, "dexPath": "code/game-21.dex", "sha256": "e7e26af00a08b1387798adf465864f3ad3310fffa8776fda5e9140ad794168e3", "size": 363728, "changelog": "新增第5关·茄霸。这将是最后一次更新，后续会关闭联机服务器。"}
+{"codeVersion": 22, "minShellVersion": 95, "dexPath": "code/game-22.dex", "sha256": "f348de215933aff2ee8e132474a502f42833824571a4dd16a3c780047ca877ef", "size": 364256, "changelog": "茄霸放大2倍，技能范围扩大，响指重做。这将是最后一次更新，后续会关闭联机服务器。"}
