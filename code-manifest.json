@@ -1,1 +1,1 @@
-{"codeVersion": 24, "minShellVersion": 95, "dexPath": "code/game-24.dex", "sha256": "54dc93f7f6c064c826be473e1e5c40c62cf57112371a7e70f9704f4442338efd", "size": 367500, "changelog": "第5关茄霸伤害提升：响指55、四连拳合计65、跳砸42、冲锋22、毒云14/秒；治疗冷却延长到10秒"}
+{"codeVersion":25,"minShellVersion":95,"dexPath":"code/game-25.dex","sha256":"e5905a650169f92f7d848258c27e454eb067145b7f2e4f36ea29ef925e31be92","size":367676,"changelog":"修复疾跑开枪枪身不动：疾跑开火切回正常持枪姿态并带后坐上跳；响指伤害50；治疗冷却8秒"}
