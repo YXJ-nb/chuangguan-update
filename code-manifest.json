@@ -1,1 +1,1 @@
-{"codeVersion": 22, "minShellVersion": 95, "dexPath": "code/game-22.dex", "sha256": "f348de215933aff2ee8e132474a502f42833824571a4dd16a3c780047ca877ef", "size": 364256, "changelog": "茄霸放大2倍，技能范围扩大，响指重做。这将是最后一次更新，后续会关闭联机服务器。"}
+{"codeVersion": 23, "minShellVersion": 95, "dexPath": "code/game-23.dex", "sha256": "3af39419d3d0d15caadad5ab5762dbc22c230ed7c15302e0a09fef1b477431c7", "size": 367144, "changelog": "第5关特效全换免费素材：响指五段、跳砸冲击波、冲锋气罩、拳击、毒云；茄霸语音调大；第5关去除背景音乐"}
